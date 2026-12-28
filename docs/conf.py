@@ -69,7 +69,7 @@ llms_txt_suppress_unknown_node_warnings = ["PassthroughTextElement", "admonition
 
 master_doc = "index"
 source_suffix = {".md": "markdown", ".rst": "restructuredtext"}
-exclude_patterns = ["_build", "build", "_includes", "shared"]
+exclude_patterns = ["_build", "build", "_includes", "shared", "release-notes-v010.md"]
 autosectionlabel_prefix_document = True
 myst_enable_extensions = [
     "dollarmath",
